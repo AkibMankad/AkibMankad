@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @AkibMankad
 - 👀 I’m interested in Front-End Technologies | Web Application
-- 🌱 I’m currently learning React.js | Node.js | MERN Stack
+- 🌱 React.js | Next.js | JavaScript | TypeScript | Micro-frontend Architecture
 - 📫 akibmankad555@gmail.com
 
 <!---
