@@ -10,12 +10,6 @@ I currently help eBay modernize its Agent Desktop using React, TypeScript, and a
 - 📈 GTM, Highcharts, and data-rich enterprise dashboards
 - 🤝 Agile delivery, cross-functional collaboration, and developer mentoring
 
-## Experience
-
-- **Senior Frontend Developer · ITC Infotech (eBay)** — Microfrontend migration, shared component libraries, Redux, React Query, Vitest, and Playwright
-- **Lead Consultant · ITC Infotech (flydubai)** — Next.js homepage rebuild, SEO, SSR exploration, Material UI, Sass, and frontend team leadership
-- **Enovia R&D Developer Specialist · Dassault Systèmes** — Enterprise React widgets, REST integrations, and 3DEXPERIENCE platform development
-
 ## Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/akib-mankad-b02b3783/)
