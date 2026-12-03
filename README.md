@@ -10,6 +10,10 @@ I currently help eBay modernize its Agent Desktop using React, TypeScript, and a
 - 📈 GTM, Highcharts, and data-rich enterprise dashboards
 - 🤝 Agile delivery, cross-functional collaboration, and developer mentoring
 
+## Currently Learning
+
+- **Namaste AI: LLMs, RAG & AI Agents Course** — LLM foundations, retrieval-augmented generation, and AI agent development
+
 ## Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/akib-mankad-b02b3783/)
