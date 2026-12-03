@@ -12,7 +12,8 @@ I currently help eBay modernize its Agent Desktop using React, TypeScript, and a
 
 ## Currently Learning
 
-- **Namaste AI: LLMs, RAG & AI Agents Course** — LLM foundations, retrieval-augmented generation, and AI agent development
+- **Namaste AI: LLMs, RAG & AI Agents Course** — LLM fundamentals and prompting to API integration, retrieval-augmented generation, AI agents and MCP. Build practical AI applications.
+- https://namastedev.com/learn/namaste-ai
 
 ## Connect
 
